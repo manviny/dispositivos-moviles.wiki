@@ -1,0 +1,10 @@
+##Preparación del entorno de trabajo para hacer apps.  
+La primera tarea es preparar un entorno de trabajo ideal que nos ayude en el desarrollo de las app para móviles. Algunas de estas herramientas serán totalmente nuevas para tí, pero estas no se van a separar de tu lado en tu vida como programador. Vamos a crear un entorno de trabajo usado por profesionales y empresas alrededor del mundo y que además son gratuitas.
+
+###Instalar en el orden indicado.
+
+* Instalar un servidor [Nodejs](http://nodejs.org/) en tu ordenador.
+* Instalar [YO](http://yeoman.io/).
+* Instalar [Sublime Text](http://www.sublimetext.com/) versión 3.
+* Crear una cuenta en [Github](https://github.com/)
+* Instalar el programa github para [mac](https://mac.github.com/), [windows](https://windows.github.com/) o linux dependiendo de tu versión.
