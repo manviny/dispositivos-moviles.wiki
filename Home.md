@@ -8,3 +8,7 @@ La primera tarea es preparar un entorno de trabajo ideal que nos ayude en el des
 * Instalar [Sublime Text](http://www.sublimetext.com/) versión 3.
 * Crear una cuenta en [Github](https://github.com/)
 * Instalar el programa github para [mac](https://mac.github.com/), [windows](https://windows.github.com/) o linux dependiendo de tu versión.
+
+###Crear la primera app.
+
+Desde [este enlace](http://yeoman.io/codelab/setup.html) de la página de yeoman nos muestra un ejemplo del workflow de trabajo que debemos seguir para empezar a programar nuestra app.
