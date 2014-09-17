@@ -11,7 +11,13 @@ La primera tarea es preparar un entorno de trabajo ideal que nos ayude en el des
 
 ###Crear la primera app.
 
+    Prerrequisitos.  
+    * Node.js v0.10.x+
+    * npm (which comes bundled with Node) v1.4.3+
+    * git  
+
 Desde [este enlace](http://yeoman.io/codelab/setup.html) de la página de yeoman nos muestra un ejemplo del workflow de trabajo que debemos seguir para empezar a programar nuestra app.
+
 ```bash
 $ node --version && npm --version  
 $ git --version  
