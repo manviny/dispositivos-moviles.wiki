@@ -12,3 +12,13 @@ La primera tarea es preparar un entorno de trabajo ideal que nos ayude en el des
 ###Crear la primera app.
 
 Desde [este enlace](http://yeoman.io/codelab/setup.html) de la página de yeoman nos muestra un ejemplo del workflow de trabajo que debemos seguir para empezar a programar nuestra app.
+```bash
+$ node --version && npm --version  
+$ git --version  
+$ npm install --global yo  
+$ yo --version && bower --version && grunt --version 
+$ npm install --global generator-angular@0.9.2  
+$ mkdir mytodo && cd mytodo  
+$ yo angular  
+$ grunt serve   
+``` 
