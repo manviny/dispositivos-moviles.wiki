@@ -30,4 +30,4 @@ $ grunt serve
 ``` 
 
 ###Aprender Bootstrap.
-Una de las herramientas que usaremos para desarrollar nuestras app será el framework bootstrap, para ello es aconsejable ver varios videotutoriales por ejemplo [devcode](http://www.youtube.com/watch?v=Qkiw1mZH_sk&list=PLQCgNGUqLK4n0rd3a6Lozw9ys_A-wSuwg)
+Una de las herramientas que usaremos para desarrollar nuestras app será el framework bootstrap V3+, para ello es aconsejable ver varios videotutoriales como por ejemplo [devcode](http://www.youtube.com/watch?v=Qkiw1mZH_sk&list=PLQCgNGUqLK4n0rd3a6Lozw9ys_A-wSuwg)
