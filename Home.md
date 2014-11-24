@@ -2,4 +2,4 @@
 
 [Instalar entorno de trabajo](https://github.com/manviny/dispositivos-moviles/wiki/Instalar-entorno-de-trabajo)
 
-[Crear nueva ruta](https://github.com/manviny/dispositivos-moviles/wiki/Crear-nueva-ruta)
+[Crear nuevo MVC (modelo, vista, controlador)](https://github.com/manviny/dispositivos-moviles/wiki/Crear-nuevo-MVC-(modelo,-vista,-controlador))
