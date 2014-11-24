@@ -9,3 +9,17 @@ $ yo angular:route mimvc
 #/views/mimvc.html
 #/scripts/controllers/mimvc.js
 ```
+
+##### Vamos a pasar datos desde js a html, en este caso será una simple variable, pero tambien podríamos hacer una petición desde js a una base de datos y seguidamente visulaizar los datos en la pantalla con el html, para ello:
+
+```javascript
+# /scripts/controllers/mimvc.js
+angular.module('miappApp')
+  .controller('MimvcCtrl', function ($scope) {
+  	$scope.mivar = 'mi primera variable'
+  });
+```
+```html
+#/views/mimvc.html
+<p>esto viene desde javascript: {{mivar}}</p>
+```
