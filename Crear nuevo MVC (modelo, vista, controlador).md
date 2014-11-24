@@ -25,3 +25,5 @@ angular.module('miappApp')
 
 <p>esto viene desde javascript: {{mivar}}</p>
 ```
+
+_Todo lo que pongamos en el fichero js empezando con la palabra $scope podrá ser accedido desde html poniendo el nombre de la variables que sigue a $scope entre {{}}_
