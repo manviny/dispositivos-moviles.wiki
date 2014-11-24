@@ -1,3 +1,1 @@
-
-
-[Instalar entorno de trabajo](https://github.com/manviny/dispositivos-moviles/wiki/Instalar-entorno-de-trabajo)
+# Creación de apps para móviles y tablets
