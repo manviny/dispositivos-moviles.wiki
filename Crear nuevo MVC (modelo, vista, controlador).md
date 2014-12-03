@@ -23,7 +23,9 @@ angular.module('miappApp')
 **/views/mimvc.html**
 ```html
 
-<p>esto viene desde javascript: {{mivar}}</p>
+<div ng-controller="MimvcCtrl">
+	<p>esto viene desde javascript: {{mivar}}</p>
+</div>
 ```
 
 _Todo lo que pongamos en el fichero js empezando con la palabra $scope podrá ser accedido desde html poniendo el nombre de la variables que sigue a $scope entre {{}}_
