@@ -12,6 +12,7 @@ $ yo angular:route mimvc
 
 ##### Vamos a pasar datos desde js a html, en este caso será una simple variable, pero tambien podríamos hacer una petición desde js a una base de datos y seguidamente visulaizar los datos en la pantalla con el html, para ello:   
 
+### Ejemplo de como pasar datos de js a html
 **/scripts/controllers/mimvc.js**
 ```javascript
 
