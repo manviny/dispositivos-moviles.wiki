@@ -6,25 +6,21 @@ Cualquier aplicación interesante debe consumir datos actualizados dinámicament
 ### En el siguiente ejemplo usaremos [OpenWeatherMap](http://openweathermap.org/)
 ```javascript
 angular.module('miappApp')
-.controller('AeropuertosCtrl', function ($scope) {
+.controller('ElTiempoCtrl', function ($scope) {
 
-    $http.get('/someUrl')
-    .success(function(misCiudades) {
-        $scope.ciudades = misCiudades;
+    $http.get('http://api.openweathermap.org/data/2.5/find?q=Mislata,es&units=metric&lang=sp')
+    .success(function(datosTiempo) {
+        $scope.miCiudad= datosTiempo;
     })
 
   });
 ```
 ```html
-<div ng-controller="AeropuertosCtrl">
-	<p>esto viene desde javascript: {{mivar}}</p>
+<div ng-controller="ElTiempoCtrl">
 	
-	<ons-list >
-	 
-	  <ons-list-item ng-repeat="ciudad in ciudades">{{ciudad.name}}</ons-list-item>
-
-	</ons-list>
-
+    <p>Temperatura: {{miciudad.list[0].main.temp}}</p>
+    <p>Presión: {{miciudad.list[0].main.pressure}}</p>
+    <p>Humedad: {{miciudad.list[0].main.humidity}}</p>
 </div>
 
 ```
