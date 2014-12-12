@@ -18,9 +18,9 @@ angular.module('miappApp')
 ```html
 <div ng-controller="ElTiempoCtrl">
 	
-    <p>Temperatura: {{miciudad.list[0].main.temp}}</p>
-    <p>Presión: {{miciudad.list[0].main.pressure}}</p>
-    <p>Humedad: {{miciudad.list[0].main.humidity}}</p>
+    <p>Temperatura: {{miCiudad.list[0].main.temp}}</p>
+    <p>Presión: {{miCiudad.list[0].main.pressure}}</p>
+    <p>Humedad: {{miCiudad.list[0].main.humidity}}</p>
 </div>
 
 ```
