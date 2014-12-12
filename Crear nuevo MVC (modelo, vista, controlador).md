@@ -28,22 +28,11 @@ angular.module('miappApp')
 </div>
 ```
 
-```html
 
-<div ng-controller="AeropuertosCtrl">
-	<p>esto viene desde javascript: {{mivar}}</p>
-	
-	<ons-list >
-	 
-	  <ons-list-item ng-repeat="friend in friends">{{friend.name}}</ons-list-item>
+### Otro ejemplo con ng-repeat y datos en formato JSON  
 
-	</ons-list>
-
-</div>
-
-```
 ```javascript
-angular.module('onsen12App')
+angular.module('miappApp')
   .controller('AeropuertosCtrl', function ($scope) {
 	$scope.mivar = 'mi primera variable';
 
@@ -62,4 +51,18 @@ angular.module('onsen12App')
 
   });
 ```
+```html
+<div ng-controller="AeropuertosCtrl">
+	<p>esto viene desde javascript: {{mivar}}</p>
+	
+	<ons-list >
+	 
+	  <ons-list-item ng-repeat="friend in friends">{{friend.name}}</ons-list-item>
+
+	</ons-list>
+
+</div>
+
+```
+
 _Todo lo que pongamos en el fichero js empezando con la palabra $scope podrá ser accedido desde html poniendo el nombre de la variables que sigue a $scope entre {{}}_
