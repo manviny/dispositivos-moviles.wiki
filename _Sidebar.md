@@ -4,7 +4,7 @@
 
 3.- [Consumir datos mediante http](https://github.com/manviny/dispositivos-moviles/wiki/Consumir-datos-mediante-HTTP)
 
-Instalar Cordova
+4.- [Instalar Cordova](https://github.com/manviny/dispositivos-moviles/wiki/Instalar-Cordova)
 
 Instalar plugin de cordova
 
