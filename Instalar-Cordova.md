@@ -3,12 +3,13 @@
 $ npm install -g cordova
 ```
 
-##Create Cordova project
+##Crear proyecto Cordova 
 ```bash
-$ # Create and go to new project
-$ cordova create valencia24 com.patrimonio24.valencia24 "Valencia24" && cd $_
-$ # Add platform
+$ # Crea proyecto
+$ cordova create eltiempo com.tunombre.eltiempo "eltiempo" && cd $_
+$ # mocwr todos las carpetas creadas a la raiz del proyecto root ../
+$ # Añadir plataforma
 $ cordova platform add android
-$ # Add plugin
+$ # Añadir plugin
 $ cordova plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-device-orientation.git
 ```
