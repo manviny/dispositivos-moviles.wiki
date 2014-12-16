@@ -22,3 +22,9 @@ $ cordova platform add android
     </script>
 </body>
 ```
+
+## Añadir la librería [ngCordova](http://ngcordova.com/docs/)
+Esta nos facilitará el uso de plugins
+```bash
+$ bower install ngCordova --save
+```
