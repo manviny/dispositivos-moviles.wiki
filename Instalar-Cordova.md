@@ -7,7 +7,7 @@ $ npm install -g cordova
 ```bash
 $ # Crea proyecto
 $ cordova create eltiempo com.tunombre.eltiempo "eltiempo" && cd $_
-$ # mocwr todos las carpetas creadas a la raiz del proyecto root ../
+$ # mover todos las carpetas creadas a la raiz del proyecto root ../
 $ # Añadir plataforma
 $ cordova platform add android
 $ # Añadir plugin
