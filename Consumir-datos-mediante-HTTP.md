@@ -6,7 +6,7 @@ Cualquier aplicación interesante debe consumir datos actualizados dinámicament
 ### En el siguiente ejemplo usaremos [OpenWeatherMap](http://openweathermap.org/)
 ```javascript
 angular.module('miappApp')
-.controller('ElTiempoCtrl', function ($scope) {
+.controller('ElTiempoCtrl', function ($scope, $http) {
 
     $http.get('http://api.openweathermap.org/data/2.5/find?q=Mislata,es&units=metric&lang=sp')
     .success(function(datosTiempo) {
