@@ -6,8 +6,8 @@
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
     $http
 ###Extraer los datos requeridos desde un objeto JSON
-[editor online](http://jsoneditoronline.org/)
-[json](http://www.json.org/)
+[editor online](http://jsoneditoronline.org/)  
+[json](http://www.json.org/)  
 
 ###Acceder al GPS de nuestro terminal móvil
 ###Presentar un mapa en nuestra app
