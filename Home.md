@@ -1,3 +1,6 @@
+[PROYECTO CON MONACA](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca)  
+
+PROYECTO CON BITNAMI MEAN
 1.- [Instalar entorno de trabajo](https://github.com/manviny/dispositivos-moviles/wiki/Instalar-entorno-de-trabajo)
 
 2.- [Crear nuevo MVC (modelo, vista, controlador)](https://github.com/manviny/dispositivos-moviles/wiki/Crear-nuevo-MVC-(modelo,-vista,-controlador))
@@ -9,5 +12,3 @@
 Instalar plugin de cordova
 
 empaquetar app
-
-[PROYECTO CON MONACA](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca)
