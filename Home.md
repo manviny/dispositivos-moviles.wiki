@@ -10,4 +10,4 @@ Instalar plugin de cordova
 
 empaquetar app
 
-[PROYECTO CON MONACA](https://github.com/manviny/dispositivos-moviles/wiki/Instalar-Cordova)
+[PROYECTO CON MONACA](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca)
