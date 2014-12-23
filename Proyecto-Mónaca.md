@@ -1,6 +1,40 @@
 [MONACA](https://monaca.io/)
 ===========================
+### Prepara entorno para usar angularjs  
+Borrar index,html y pegar este código
+```html
+<!DOCTYPE HTML>
+<html ng-app="myApp">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <script src="components/loader.js"></script>
+    <link rel="stylesheet" href="components/loader.css">
+    <link rel="stylesheet" href="css/style.css">
+     <script>
+        angular.module('myApp', ['onsen']);
+    </script>
+</head>
+<body>
+    <ons-tabbar var="tabbar">
+        <ons-tabbar-item
+            icon="home"
+            label="Home"
+            page="navigator.html"
+            active="true"></ons-tabbar-item>
+        <ons-tabbar-item
+            icon="comment"
+            label="Comments"
+            page="page2.html"></ons-tabbar-item>
+        <ons-tabbar-item
+            icon="gear"
+            label="Settings"
+            page="page3.html"></ons-tabbar-item>
+    </ons-tabbar>
 
+</body>
+</html>
+```
 ### Conectar datos entre javascript y html y viceversa  
     $scope
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
