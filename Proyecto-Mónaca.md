@@ -56,6 +56,44 @@ var app = angular.module('myApp', ['onsen']);
     <script src="js/directives.js"></script>
     <script src="js/filters.js"></script>
 ```
+### Crear portada con imagen de fondo.  
+Añadir carpeta img y subir fondo que usaremos como fondo
+--www  
+----css  
+----js  
+----img
+En style.css pegamos lo siguiente:
+```css
+#home {
+  background: url(../img/clouds.jpg) no-repeat center center fixed; 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+  color: #fff;
+  height:100%;
+}
+#intro {
+  padding: 80px 40px 40px;
+}
+.title {
+  float: left;
+  color: #fff;
+  font-size: 2.5em;
+  line-height: 0.9em;
+  text-shadow: 0.05em 0.05em 0.14em black;
+}
+.sub {
+  line-height: 1.2em;
+  text-shadow: 0.1em 0.1em 0.2em black;
+}
+.clearfix{
+  clear: both;
+}
+```
+
+
+```js
 ### Conectar datos entre javascript y html y viceversa  
     $scope
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
