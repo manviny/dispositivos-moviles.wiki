@@ -106,7 +106,7 @@ y en nuestro .html de la portada, esto:
 ```
 
 
-```js
+
 ### Conectar datos entre javascript y html y viceversa  
     $scope
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
