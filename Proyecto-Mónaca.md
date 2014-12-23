@@ -42,6 +42,13 @@
 ```js
 var app = angular.module('myApp', ['onsen']);
 ```
+** El siguiente paso no es necesario pero sí interesante si nuestras aplicación es compleja. Crear los siguientes ficheros en la carpeta js e importarlos en el index después de app.js 
+```html
+    <script src="js/services.js"></script>
+    <script src="js/controllers.js"></script>
+    <script src="js/directives.js"></script>
+    <script src="js/filters.js"></script>
+```
 ### Conectar datos entre javascript y html y viceversa  
     $scope
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
