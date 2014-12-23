@@ -61,7 +61,7 @@ Añadir carpeta img y subir fondo que usaremos como fondo
 --www  
 ----css  
 ----js  
-----img
+----img  
 En style.css pegamos lo siguiente:
 ```css
 #home {
@@ -90,6 +90,19 @@ En style.css pegamos lo siguiente:
 .clearfix{
   clear: both;
 }
+```
+y en nuestro .html de la portada, esto:  
+```html
+<ons-page>
+ 
+  <div  id="home">
+    <div id="intro">
+        <h1 class="title">El Tiempo</h1>
+        <p class="sub clearfix">... allá donde estés</p>
+    </div>
+  </div>
+
+</ons-page>
 ```
 
 
