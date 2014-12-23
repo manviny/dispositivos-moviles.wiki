@@ -1,7 +1,7 @@
 [MONACA](https://monaca.io/)
 ===========================
 ### Prepara entorno para usar angularjs  
-Borrar index,html y pegar este código
+  1. Borrar index.html y pegar este código
 ```html
 <!DOCTYPE HTML>
 <html ng-app="myApp">
@@ -34,6 +34,13 @@ Borrar index,html y pegar este código
 
 </body>
 </html>
+```
+  2. Crear carpeta js y añadir fichero app.js
+  www
+    --css
+    --js
+```js
+var app = angular.module('myApp', ['onsen']);
 ```
 ### Conectar datos entre javascript y html y viceversa  
     $scope
