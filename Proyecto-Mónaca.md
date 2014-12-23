@@ -35,10 +35,10 @@
 </body>
 </html>
 ```
-**Crear carpeta js y añadir fichero app.js**
-  www  
-    --css  
-    --js  
+**Crear carpeta js y añadir fichero app.js**  
+    www  
+      --css  
+      --js  
 ```js
 var app = angular.module('myApp', ['onsen']);
 ```
