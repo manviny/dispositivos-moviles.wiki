@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="css/style.css">
     
     <script>var app = angular.module('myApp', ['onsen']);</script>
+
 </head>
 <body>
     <ons-tabbar var="tabbar">
