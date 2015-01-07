@@ -80,7 +80,8 @@ En style.css que encontramos dentro de la carpeta CSS pegamos lo siguiente:
   clear: both;
 }
 ```
-y en nuestro .html de la portada, esto:  
+y en nuestro page1.html, esto,:
+( renombrar la pagian page1.html por portada.html y tambien cambiar el nombre dentro del fichero navigator.html para que apunte a portada.html  
 ```html
 <ons-page>
  
