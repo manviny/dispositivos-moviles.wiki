@@ -12,8 +12,10 @@
     <link rel="stylesheet" href="components/loader.css">
     <link rel="stylesheet" href="css/style.css">
     
-    <script>var app = angular.module('myApp', ['onsen']);</script>
-
+     <script> angular.module('myApp', ['onsen']);</script>
+     
+     <script src="js/app.js"></script>
+     
 </head>
 <body>
     <ons-tabbar var="tabbar">
