@@ -44,13 +44,7 @@
 ```js
 var app = angular.module('myApp', ['onsen']);
 ```
-** El siguiente paso no es necesario pero sí interesante si nuestras aplicación es compleja. Crear los siguientes ficheros en la carpeta js e importarlos en el index después de app.js 
-```html
-    <script src="js/services.js"></script>
-    <script src="js/controllers.js"></script>
-    <script src="js/directives.js"></script>
-    <script src="js/filters.js"></script>
-```
+
 ### Crear portada con imagen de fondo.  
 Añadir carpeta img y subir fondo que usaremos como fondo
 --www  
