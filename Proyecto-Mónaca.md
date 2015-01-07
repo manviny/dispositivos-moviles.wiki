@@ -51,7 +51,7 @@ Añadir carpeta img y subir fondo que usaremos como fondo
 ----css  
 ----js  
 ----img  
-En style.css pegamos lo siguiente:
+En style.css que encontramos dentro de la carpeta CSS pegamos lo siguiente:
 ```css
 #home {
   background: url(../img/clouds.jpg) no-repeat center center fixed; 
