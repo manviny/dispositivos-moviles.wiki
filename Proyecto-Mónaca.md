@@ -4,7 +4,9 @@
 [2.- Crear portada con imagen de fondo.](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#2--crear-portada-con-imagen-de-fondo)   
 [3.- Conectar datos entre javascript y html.](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#3--conectar-datos-entre-javascript-y-html)   
 [4.- Comunicar con una api de terceros mediante $http](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#4--comunicar-con-una-api-de-terceros-mediante-http)   
-[5.- Acceder al hardware del teléfono.](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#5--acceder-al-hardware-del-tel%C3%A9fono)   
+[5.- Acceder al hardware del teléfono.](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#5--acceder-al-hardware-del-tel%C3%A9fono)  
+[6.-Presentar un mapa en nuestra app](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#6-presentar-un-mapa-en-nuestra-app) 
+
 ### 1.- Prepara entorno para usar angularjs  
 **Borrar index.html y pegar este código**
 ```html
