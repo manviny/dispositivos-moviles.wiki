@@ -118,9 +118,8 @@ Para crear una variable, añadimos este código
 *app.js*   
 
 ´´´js
-   /**
-     * El Tiempo Ctrl
-     */ 
+     // El Tiempo Ctrl
+
     app.controller('ElTiempoCtrl', function($scope, $http) {  
         $scope.mitemperatura ="Temperatura en Valencia: 25 ºC"
     });
