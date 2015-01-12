@@ -4,7 +4,7 @@
 [2.- Crear portada con imagen de fondo.](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#2--crear-portada-con-imagen-de-fondo)   
 [3.- Conectar datos entre javascript y html.](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#3--conectar-datos-entre-javascript-y-html)   
 [4.- Comunicar con una api de terceros mediante $http](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#4--comunicar-con-una-api-de-terceros-mediante-http)   
-
+[5.- Acceder al hardware del teléfono.](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#5--acceder-al-hardware-del-tel%C3%A9fono)   
 ### 1.- Prepara entorno para usar angularjs  
 **Borrar index.html y pegar este código**
 ```html
@@ -183,7 +183,7 @@ Para extraer datos requeridos desde un objeto JSON, podemos ayudarnos de las sug
 ###5.- Acceder al hardware del teléfono.
 En este caso vamos a acceder al GPS de nuestro terminal móvil.  
 
-###Presentar un mapa en nuestra app
+###6.-Presentar un mapa en nuestra app
 añadir:  
 * leaflet.css  
 * leaflet.js  
