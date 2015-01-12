@@ -160,7 +160,7 @@ En este caso solamente queremos el nombre de la localidad y su temperatura, para
 *eltiempo.html*
 ```js
     app.controller('ElTiempoCtrl', function($scope, $http) {  
-        $scope.mitemperatura ="Temperatura en Valencia: 25 ºC";
+        //$scope.mitemperatura ="Temperatura en Valencia: 25 ºC";
         
         $http.get('http://api.openweathermap.org/data/2.5/weather?q=Valencia,es&units=metric&lang=sp').
         success(function(data) {
@@ -171,15 +171,13 @@ En este caso solamente queremos el nombre de la localidad y su temperatura, para
     }); 
 ```
 
-
-
-
-
-###Extraer los datos requeridos desde un objeto JSON
+Para extraer datos requeridos desde un objeto JSON, podemos ayudarnos de las suguientes webs
 [editor online](http://jsoneditoronline.org/)  
 [json](http://www.json.org/)  
 
-###Acceder al GPS de nuestro terminal móvil
+###5.- Acceder al hardware del teléfono.
+En este caso vamos a acceder al GPS de nuestro terminal móvil.  
+
 ###Presentar un mapa en nuestra app
 añadir:  
 * leaflet.css  
