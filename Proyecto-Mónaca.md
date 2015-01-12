@@ -185,7 +185,9 @@ Para extraer datos requeridos desde un objeto JSON, podemos ayudarnos de las sug
 
 [volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
 ###5.- Acceder al hardware del teléfono.
-En este caso vamos a acceder al GPS de nuestro terminal móvil.  
+En este caso vamos a acceder al GPS de nuestro terminal móvil. Para ello debemos activar el plugin que nos permita acceder al GSP del teléfono:  
+File > Manage Cordova Plugin...   
+ 
 
 [volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
 ###6.-Presentar un mapa en nuestra app
