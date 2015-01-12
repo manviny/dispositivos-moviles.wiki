@@ -197,30 +197,54 @@ Activar el plugin **Geolocation** haciendo click en el botón **enable**
 Añadir el siguiente controlador 
 **app.js**  
 ```js
+   /**
+     * GPS Ctrl
+     */ 
     app.controller('GpsCtrl', function($scope) { 
 
       var options = {enableHighAccuracy: true,timeout: 5000, maximumAge: 0};
- 
-      var onSuccess = function(position) {
-         $scope.latitude = position.coords.latitude;
-         $scope.longitude = position.coords.longitude;
-         $scope.altitude = position.coords.altitude;
-         $scope.accuracy = position.coords.accuracy;
-         $scope.altitudeAccuracy = position.coords.altitudeAccuracy;
-         $scope.heading = position.coords.heading;
-         $scope.speed = position.coords.speed;
-         $scope.speed = position.coords.speed;
-         $scope.timestamp = position.coords.timestamp;         
+
+      var onSuccess = function(position) {alert(position.coords.latitude)
+         $scope.$apply(function(){
+             $scope.latitude = position.coords.latitude; 
+             $scope.longitude = position.coords.longitude;
+             $scope.altitude = position.coords.altitude;
+             $scope.accuracy = position.coords.accuracy;
+             $scope.altitudeAccuracy = position.coords.altitudeAccuracy;
+             $scope.heading = position.coords.heading;
+             $scope.speed = position.coords.speed;
+             $scope.speed = position.coords.speed;
+             $scope.timestamp = position.coords.timestamp;              
+         })
        };
 
        // onError Callback receives a PositionError object
-       function onError(error) {
+       function onError(error) {alert("no")
            $scope.error = error.code + ' ' + error.message
+           console.log(error)
        }
 
-       navigator.geolocation.getCurrentPosition(onSuccess, onError, options);
-   })
+       navigator.geolocation.getCurrentPosition(onSuccess, onError);
+   }) 
 ```
+
+**gps.html**  
+```html
+<ons-page class="center"  ng-controller="GpsCtrl">
+
+    <ons-toolbar>
+        <div class="center">El Tiempo</div>
+    </ons-toolbar>
+
+    <p>latitud:  {{latitude}}</p>
+       
+</ons-page>
+```
+
+y como en los otros casos, en index.html debemos apuntar a gps.html, para poder visulaizarlo.  
+
+
+
 
 [volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
 ###6.-Presentar un mapa en nuestra app
