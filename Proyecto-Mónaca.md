@@ -1,7 +1,9 @@
 [MONACA](https://monaca.io/)
 ===========================
+[]()
 [2.- Crear portada con imagen de fondo.](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#2--crear-portada-con-imagen-de-fondo)
-
+[3.- Conectar datos entre javascript y html.](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#3--conectar-datos-entre-javascript-y-html)
+[]()
 
 ### 1.- Prepara entorno para usar angularjs  
 **Borrar index.html y pegar este código**
