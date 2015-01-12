@@ -138,7 +138,7 @@ En el paso 1 hemos creado una variable, esta debe estar precedida por el conecto
 
 | javascript           	| HTML          	|
 |----------------------	|---------------	|
-| $scope.mitemperatura 	| mitemperatura 	|   
+| $scope.mitemperatura 	| {{mitemperatura}} 	|   
 
 
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
