@@ -197,28 +197,29 @@ Activar el plugin **Geolocation** haciendo click en el botón **enable**
 Añadir el siguiente controlador 
 **app.js**  
 ```js
-app.controller('GpsCtrl', function($scope) {  
-var onSuccess = function(position) {
-    $scope.latitude = position.coords.latitude;
-    $scope.longitude = position.coords.longitude;
-    $scope.altitude = position.coords.altitude;
-    $scope.accuracy = position.coords.accuracy;
-    $scope.altitudeAccuracy = position.coords.altitudeAccuracy;
-    $scope.heading = position.coords.heading;
-    $scope.speed = position.coords.speed;
-    $scope.speed = position.coords.speed;
-    $scope.timestamp = position.coords.timestamp;
-                
-};
+    app.controller('GpsCtrl', function($scope) { 
 
-// onError Callback receives a PositionError object
-//
-function onError(error) {
-  $scope.error = error.code + ' ' + error.message
-}
+      var options = {enableHighAccuracy: true,timeout: 5000, maximumAge: 0};
+ 
+      var onSuccess = function(position) {
+         $scope.latitude = position.coords.latitude;
+         $scope.longitude = position.coords.longitude;
+         $scope.altitude = position.coords.altitude;
+         $scope.accuracy = position.coords.accuracy;
+         $scope.altitudeAccuracy = position.coords.altitudeAccuracy;
+         $scope.heading = position.coords.heading;
+         $scope.speed = position.coords.speed;
+         $scope.speed = position.coords.speed;
+         $scope.timestamp = position.coords.timestamp;         
+       };
 
-navigator.geolocation.getCurrentPosition(onSuccess, onError);
-})
+       // onError Callback receives a PositionError object
+       function onError(error) {
+           $scope.error = error.code + ' ' + error.message
+       }
+
+       navigator.geolocation.getCurrentPosition(onSuccess, onError, options);
+   })
 ```
 
 [volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
