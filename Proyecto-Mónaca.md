@@ -97,7 +97,7 @@ y en nuestro page1.html, esto:( renombrar la pagina page1.html por portada.html 
 
 </ons-page>
 ```
-
+[volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)
 
 
 ### 3.- Conectar datos entre javascript y html. 
