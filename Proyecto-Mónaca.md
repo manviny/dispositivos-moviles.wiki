@@ -117,7 +117,10 @@ En este paso vamos a pasar datos a desde javascript a html, para ello seguimos d
 Para crear una variable, añadimos este código
 *app.js*     
 
-´´´js
+```js
+   /**
+     * El Tiempo Ctrl
+     */ 
     app.controller('ElTiempoCtrl', function($scope, $http) {  
         $scope.mitemperatura ="Temperatura en Valencia: 25 ºC"
     });
