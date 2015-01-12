@@ -1,6 +1,6 @@
 [MONACA](https://monaca.io/)
 ===========================
-### Prepara entorno para usar angularjs  
+### 1.- Prepara entorno para usar angularjs  
 **Borrar index.html y pegar este código**
 ```html
 <!DOCTYPE HTML>
@@ -45,7 +45,7 @@
 var app = angular.module('myApp', ['onsen']);
 ```
 
-### Crear portada con imagen de fondo.  
+### 2.- Crear portada con imagen de fondo.  
 Añadir carpeta img y subir fondo que usaremos como fondo
 --www  
 ----css  
