@@ -81,6 +81,7 @@ En style.css que encontramos dentro de la carpeta CSS pegamos lo siguiente:
 }
 ```
 y en nuestro page1.html, esto:( renombrar la pagina page1.html por portada.html y tambien cambiar el nombre dentro del fichero en navigator.html para que apunte a la página renombrada portada.html  
+
 ```html
 <ons-page>
  
@@ -100,6 +101,7 @@ y en nuestro page1.html, esto:( renombrar la pagina page1.html por portada.html 
 Para ver un ejemplo de como comunicar nuestro código **javascript con html**, vamos a crear una pantalla que nos indicará la temperatura de un municipio.  
 Aprovechamos la página denominada page2.html y la renombremos por **eltiempo.html**, en el index.html debemos cambiar tambien el nombre para que apunte a esta nueva página.    
 *eltiempo.html*    
+
 ```html
 <ons-page class="center">
 
@@ -108,11 +110,13 @@ Aprovechamos la página denominada page2.html y la renombremos por **eltiempo.ht
     </ons-toolbar>
 
 </ons-page>
-```
+```  
+
 En este paso vamos a pasar datos a desde javascript a html, para ello seguimos dos pasos:  
 1.- crear un controlador con nuestro código javascript  
 Para crear una variable, añadimos este código
-*app.js*
+*app.js*   
+
 ´´´js
    /**
      * El Tiempo Ctrl
