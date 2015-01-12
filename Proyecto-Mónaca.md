@@ -204,7 +204,7 @@ Añadir el siguiente controlador
 
       var options = {enableHighAccuracy: true,timeout: 5000, maximumAge: 0};
 
-      var onSuccess = function(position) {alert(position.coords.latitude)
+      var onSuccess = function(position) {
          $scope.$apply(function(){
              $scope.latitude = position.coords.latitude; 
              $scope.longitude = position.coords.longitude;
@@ -219,13 +219,13 @@ Añadir el siguiente controlador
        };
 
        // onError Callback receives a PositionError object
-       function onError(error) {alert("no")
+       function onError(error) {
            $scope.error = error.code + ' ' + error.message
            console.log(error)
        }
 
        navigator.geolocation.getCurrentPosition(onSuccess, onError);
-   }) 
+   })     
 ```
 
 **gps.html**  
@@ -237,7 +237,7 @@ Añadir el siguiente controlador
     </ons-toolbar>
 
     <p>latitud:  {{latitude}}</p>
-       
+    <p>longitud: {{longitude}}</p>   
 </ons-page>
 ```
 
