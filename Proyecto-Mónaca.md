@@ -1,7 +1,7 @@
 [MONACA](https://monaca.io/)
 ===========================
 
-[2.- Crear portada con imagen de fondo.](#seccion2)
+
 
 ### 1.- Prepara entorno para usar angularjs  
 **Borrar index.html y pegar este código**
@@ -48,7 +48,7 @@
 var app = angular.module('myApp', ['onsen']);
 ```
 
-### <a id="seccion2"></a>2.- Crear portada con imagen de fondo.  
+###2.- Crear portada con imagen de fondo.  
 Añadir carpeta img y subir fondo que usaremos como fondo
 --www  
 ----css  
