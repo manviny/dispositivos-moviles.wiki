@@ -165,7 +165,7 @@ En nuestro caso vamos a pedirle datos de Valencia, para ello debemos hacer la si
 {"coord":{"lon":-0.38,"lat":39.47},"sys":{"type":3,"id":174284,"message":0.0373,"country":"ES","sunrise":1421047251,"sunset":1421081937},"weather":[{"id":804,"main":"Clouds","description":"nubes","icon":"04n"}],"base":"cmc stations","main":{"temp":5.2,"humidity":94,"pressure":1034.34,"temp_min":5.2,"temp_max":5.2},"wind":{"speed":2.16,"deg":342.002},"clouds":{"all":88},"dt":1421043287,"id":2509954,"name":"Valencia","cod":200}
 ``` 
 En este caso solamente queremos el nombre de la localidad y su temperatura, para ello nuestro código queda de la siguiente forma:  
-*eltiempo.html*
+*app.js*
 ```js
     app.controller('ElTiempoCtrl', function($scope, $http) {  
         //$scope.mitemperatura ="Temperatura en Valencia: 25 ºC";
