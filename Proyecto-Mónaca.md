@@ -97,8 +97,9 @@ y en nuestro page1.html, esto:( renombrar la pagina page1.html por portada.html 
 
 
 ### 3.- Conectar datos entre javascript y html. 
-Para ver un ejemplo de como comunicar nuestro código javascript con html, vamos a crear una pantalla que nos indicará la temperatura de un municipio.  
-Aprovechamos la página denominada page2.html y la renombremos por eltiempo.html, en el index.html debemos cambiar tambien el nombre para que apunte a esta nueva página.    
+Para ver un ejemplo de como comunicar nuestro código **javascript con html**, vamos a crear una pantalla que nos indicará la temperatura de un municipio.  
+Aprovechamos la página denominada page2.html y la renombremos por **eltiempo.html**, en el index.html debemos cambiar tambien el nombre para que apunte a esta nueva página.    
+*eltiempo.html*    
 ```html
 <ons-page class="center">
 
@@ -108,7 +109,35 @@ Aprovechamos la página denominada page2.html y la renombremos por eltiempo.html
 
 </ons-page>
 ```
+En este paso vamos a pasar datos a desde javascript a html, para ello seguimos dos pasos:  
+1.- crear un controlador con nuestro código javascript  
+Para crear una variable, añadimos este código
+*app.js*
+´´´javascript
+   /**
+     * El Tiempo Ctrl
+     */ 
+    app.controller('ElTiempoCtrl', function($scope, $http) {  
+        $scope.mitemperatura ="Temperatura en Valencia: 25 ºC"
+    });
+```
+2.- presentar los datos en el HTML
+*eltiempo.html*
+```html
+<ons-page class="center"  ng-controller="ElTiempoCtrl">
 
+    <ons-toolbar>
+        <div class="center">El Tiempo</div>
+    </ons-toolbar>
+
+    <p>Temperatura y ciudad =>  {{mitemperatura}}</p>
+       
+</ons-page>
+````
+En el paso 1 hemos creado una variable, esta debe estar precedida por el conector **$scope** para hacerla accesible en nuestro código html. En el segundo paso accedemos al valor de la variable mediante {{mivariable}}.  
+| javascript           | HTML |
+|----------------------|------|
+| $scope.mitemperatura |{{ddd}}      |
 
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
     $http
