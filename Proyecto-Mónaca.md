@@ -169,13 +169,14 @@ En este caso solamente queremos el nombre de la localidad y su temperatura, para
 ```js
     app.controller('ElTiempoCtrl', function($scope, $http) {  
         //$scope.mitemperatura ="Temperatura en Valencia: 25 ºC";
-        
-        $http.get('http://api.openweathermap.org/data/2.5/weather?q=Valencia,es&units=metric&lang=sp').
-        success(function(data) {
+
+        $http.get('http://api.openweathermap.org/data/2.5/weather?q=Valencia,es&units=metric&lang=sp')
+        .success(function(data) {
             $scope.localidad = data.name;
             $scope.temperatura = data.main.temp;
             $scope.mitemperatura = data.name + '  ' + data.main.temp + ' ºC';
-        })         
+        })           
+         
     }); 
 ```
 
