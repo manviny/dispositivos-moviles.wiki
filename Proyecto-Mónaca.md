@@ -145,6 +145,8 @@ En el paso 1 hemos creado una variable, esta debe estar precedida por el conecto
 | $scope.mitemperatura 	| {{mitemperatura}} 	|   
 
 
+**Muy importante** es crear un controlador en nuestro código javascript *app.controller('ElTiempoCtrl', ...* e indicar en HTML que vamos a hacer uso de él en la primera linea de nuestro código *ng-controller="ElTiempoCtrl"*  
+
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
     $http
 ###Extraer los datos requeridos desde un objeto JSON
