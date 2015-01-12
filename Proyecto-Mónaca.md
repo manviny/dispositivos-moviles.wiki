@@ -51,7 +51,7 @@
 ```js
 var app = angular.module('myApp', ['onsen']);
 ```
-
+[volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
 ###2.- Crear portada con imagen de fondo.  
 Añadir carpeta img y subir fondo que usaremos como fondo
 --www  
@@ -153,6 +153,7 @@ En el paso 1 hemos creado una variable, esta debe estar precedida por el conecto
 
 
 **Muy importante** prestar especial atención en los dos ficheros a la palabra **ElTiempoCtrl**, pues és la que hace de conector entre ambos. 
+[volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
 
 ###4.- Comunicar con una api de terceros mediante $http 
 
@@ -182,9 +183,11 @@ Para extraer datos requeridos desde un objeto JSON, podemos ayudarnos de las sug
 [editor online](http://jsoneditoronline.org/)  
 [json](http://www.json.org/)  
 
+[volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
 ###5.- Acceder al hardware del teléfono.
 En este caso vamos a acceder al GPS de nuestro terminal móvil.  
 
+[volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
 ###6.-Presentar un mapa en nuestra app
 añadir:  
 * leaflet.css  
