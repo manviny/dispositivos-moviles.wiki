@@ -1,6 +1,6 @@
 [MONACA](https://monaca.io/)
 ===========================
-
+[2](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#2--crear-portada-con-imagen-de-fondo)
 
 
 ### 1.- Prepara entorno para usar angularjs  
