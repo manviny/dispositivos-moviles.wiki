@@ -135,9 +135,9 @@ Para crear una variable, añadimos este código
 </ons-page>
 ````
 En el paso 1 hemos creado una variable, esta debe estar precedida por el conector **$scope** para hacerla accesible en nuestro código html. En el segundo paso accedemos al valor de la variable mediante {{mivariable}}.  
-| javascript           | HTML |
-|----------------------|------|
-| $scope.mitemperatura |{{ddd}}      |
+| javascript           | HTML            |
+|----------------------|-----------------|
+| $scope.mitemperatura |{{mitemperatura}}|
 
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
     $http
