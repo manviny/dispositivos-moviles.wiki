@@ -107,7 +107,7 @@ y en nuestro page1.html, esto:( renombrar la pagina page1.html por portada.html 
 ### 3.- Conectar datos entre javascript y html. 
 Para ver un ejemplo de como comunicar nuestro código **javascript con html**, vamos a crear una pantalla que nos indicará la temperatura de un municipio.  
 Aprovechamos la página denominada page2.html y la renombremos por **eltiempo.html**, en el index.html debemos cambiar tambien el nombre para que apunte a esta nueva página.    
-*eltiempo.html*    
+**eltiempo.html**    
 
 ```html
 <ons-page class="center">
@@ -122,7 +122,7 @@ Aprovechamos la página denominada page2.html y la renombremos por **eltiempo.ht
 En este paso vamos a pasar datos a desde javascript a html, para ello seguimos dos pasos:  
 1.- crear un controlador con nuestro código javascript  
 Para crear una variable, añadimos este código
-*app.js*     
+**app.js**     
 
 ```js
    /**
@@ -133,7 +133,7 @@ Para crear una variable, añadimos este código
     });
 ```  
 2.- presentar los datos en el HTML
-*eltiempo.html*
+**eltiempo.html**
 ```html
 <ons-page class="center"  ng-controller="ElTiempoCtrl">
 
@@ -165,7 +165,7 @@ En nuestro caso vamos a pedirle datos de Valencia, para ello debemos hacer la si
 {"coord":{"lon":-0.38,"lat":39.47},"sys":{"type":3,"id":174284,"message":0.0373,"country":"ES","sunrise":1421047251,"sunset":1421081937},"weather":[{"id":804,"main":"Clouds","description":"nubes","icon":"04n"}],"base":"cmc stations","main":{"temp":5.2,"humidity":94,"pressure":1034.34,"temp_min":5.2,"temp_max":5.2},"wind":{"speed":2.16,"deg":342.002},"clouds":{"all":88},"dt":1421043287,"id":2509954,"name":"Valencia","cod":200}
 ``` 
 En este caso solamente queremos el nombre de la localidad y su temperatura, para ello nuestro código queda de la siguiente forma:  
-*app.js*
+**app.js**
 ```js
     app.controller('ElTiempoCtrl', function($scope, $http) {  
         //$scope.mitemperatura ="Temperatura en Valencia: 25 ºC";
