@@ -149,12 +149,27 @@ En el paso 1 hemos creado una variable, esta debe estar precedida por el conecto
 
 ###4.- Comunicar con una api de terceros mediante $http 
 
-Para que nuestra app sea dinámica debemos consumir datos de fuentes externa en este caso lo haremos desde el servicio openweather que nos devuelve datos del tiempo de una o varias localidades en formato JSON.  
+Para que nuestra app sea dinámica debemos consumir datos de fuentes externa en este caso lo haremos desde el servicio [openwheatermap](http://openweathermap.org/) que nos devuelve datos del tiempo de una o varias localidades en formato JSON.  
 
-En nuestro caso vamos a pedirle datos de Valencia, para ello debemos hacer la siguiente llamada, *http://api.openweathermap.org/data/2.5/weather?q=Valencia,uk&units=metric&lang=sp*. Si pusieramos esta linea en la url de nuestro navegador, veremos que nos devuelve datos en formato json
+En nuestro caso vamos a pedirle datos de Valencia, para ello debemos hacer la siguiente llamada, *http://api.openweathermap.org/data/2.5/weather?q=Valencia,es&units=metric&lang=sp*. Si pusieramos esta linea en la url de nuestro navegador, veremos que nos devuelve datos en formato json
+
 ```json
-{"coord":{"lon":-2.78,"lat":53.44},"sys":{"message":0.0748,"country":"United Kingdom","sunrise":1421050866,"sunset":1421079478},"weather":[{"id":500,"main":"Rain","description":"lluvia ligera","icon":"10n"}],"base":"cmc stations","main":{"temp":9.831,"temp_min":9.831,"temp_max":9.831,"pressure":1009.64,"sea_level":1014.88,"grnd_level":1009.64,"humidity":82},"wind":{"speed":13.06,"deg":238.002},"clouds":{"all":88},"rain":{"3h":1},"dt":1421043078,"id":2639928,"name":"Prescot","cod":200}
+{"coord":{"lon":-0.38,"lat":39.47},"sys":{"type":3,"id":174284,"message":0.0373,"country":"ES","sunrise":1421047251,"sunset":1421081937},"weather":[{"id":804,"main":"Clouds","description":"nubes","icon":"04n"}],"base":"cmc stations","main":{"temp":5.2,"humidity":94,"pressure":1034.34,"temp_min":5.2,"temp_max":5.2},"wind":{"speed":2.16,"deg":342.002},"clouds":{"all":88},"dt":1421043287,"id":2509954,"name":"Valencia","cod":200}
 ``` 
+En este caso solamente queremos el nombre de la localidad y su temperatura, para ello nuestro código queda de la siguiente forma:  
+*eltiempo.html*
+```js
+    app.controller('ElTiempoCtrl', function($scope, $http) {  
+        $scope.mitemperatura ="Temperatura en Valencia: 25 ºC";
+        
+        $http.get('http://api.openweathermap.org/data/2.5/weather?q=Valencia,es&units=metric&lang=sp').
+        success(function(data) {
+            $scope.localidad = data.name;
+            $scope.temperatura = data.main.temp;
+            $scope.mitemperatura = data.name + '  ' + data.main.temp + ' ºC';
+        })         
+    }); 
+```
 
 
 
