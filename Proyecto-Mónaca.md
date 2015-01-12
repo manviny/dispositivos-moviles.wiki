@@ -80,8 +80,7 @@ En style.css que encontramos dentro de la carpeta CSS pegamos lo siguiente:
   clear: both;
 }
 ```
-y en nuestro page1.html, esto,:
-( renombrar la pagian page1.html por portada.html y tambien cambiar el nombre dentro del fichero navigator.html para que apunte a portada.html  
+y en nuestro page1.html, esto:( renombrar la pagina page1.html por portada.html y tambien cambiar el nombre dentro del fichero en navigator.html para que apunte a la página renombrada portada.html  
 ```html
 <ons-page>
  
@@ -97,8 +96,20 @@ y en nuestro page1.html, esto,:
 
 
 
-### Conectar datos entre javascript y html y viceversa  
-    $scope
+### 3.- Conectar datos entre javascript y html. 
+Para ver un ejemplo de como comunicar nuestro código javascript con html, vamos a crear una pantalla que nos indicará la temperatura de un municipio.  
+Aprovechamos la página denominada page2.html y la renombremos por eltiempo.html, en el index.html debemos cambiar tambien el nombre para que apunte a esta nueva página.    
+```html
+<ons-page class="center">
+
+    <ons-toolbar>
+        <div class="center">El Tiempo</div>
+    </ons-toolbar>
+
+</ons-page>
+```
+
+
 ###Comunicar con una api de terceros mediante $http ( en este caso openweather)
     $http
 ###Extraer los datos requeridos desde un objeto JSON
