@@ -176,7 +176,9 @@ En este caso solamente queremos el nombre de la localidad y su temperatura, para
             $scope.temperatura = data.main.temp;
             $scope.mitemperatura = data.name + '  ' + data.main.temp + ' ºC';
         })           
-         
+        .error(function(data, status, headers, config) {
+            console.debug(data, status, headers, config);
+        }); 
     }); 
 ```
 
@@ -187,7 +189,11 @@ Para extraer datos requeridos desde un objeto JSON, podemos ayudarnos de las sug
 [volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
 ###5.- Acceder al hardware del terminal.
 En este caso vamos a acceder al GPS de nuestro terminal móvil. Para ello debemos activar el plugin que nos permita acceder al GSP del teléfono:  
+  
 File > Manage Cordova Plugin...   
+
+Activar **Geolocation**  
+  
  
 
 [volver](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca#monaca)   
