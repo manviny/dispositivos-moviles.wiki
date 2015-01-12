@@ -147,8 +147,19 @@ En el paso 1 hemos creado una variable, esta debe estar precedida por el conecto
 
 **Muy importante** prestar especial atención en los dos ficheros a la palabra **ElTiempoCtrl**, pues és la que hace de conector entre ambos. 
 
-###Comunicar con una api de terceros mediante $http ( en este caso openweather)
-    $http
+###4.- Comunicar con una api de terceros mediante $http 
+
+Para que nuestra app sea dinámica debemos consumir datos de fuentes externa en este caso lo haremos desde el servicio openweather que nos devuelve datos del tiempo de una o varias localidades en formato JSON.  
+
+En nuestro caso vamos a pedirle datos de Valencia, para ello debemos hacer la siguiente llamada, *http://api.openweathermap.org/data/2.5/weather?q=Valencia,uk&units=metric&lang=sp*. Si pusieramos esta linea en la url de nuestro navegador, veremos que nos devuelve datos en formato json
+```json
+{"coord":{"lon":-2.78,"lat":53.44},"sys":{"message":0.0748,"country":"United Kingdom","sunrise":1421050866,"sunset":1421079478},"weather":[{"id":500,"main":"Rain","description":"lluvia ligera","icon":"10n"}],"base":"cmc stations","main":{"temp":9.831,"temp_min":9.831,"temp_max":9.831,"pressure":1009.64,"sea_level":1014.88,"grnd_level":1009.64,"humidity":82},"wind":{"speed":13.06,"deg":238.002},"clouds":{"all":88},"rain":{"3h":1},"dt":1421043078,"id":2639928,"name":"Prescot","cod":200}
+``` 
+
+
+
+
+
 ###Extraer los datos requeridos desde un objeto JSON
 [editor online](http://jsoneditoronline.org/)  
 [json](http://www.json.org/)  
