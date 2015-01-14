@@ -1,4 +1,4 @@
-[PROYECTO CON MONACA](https://github.com/manviny/dispositivos-moviles/wiki/Proyecto-M%C3%B3naca)  
+[PROYECTO CON MONACA](https://github.com/manviny/dispositivos-moviles#monaca)  
 
 PROYECTO CON BITNAMI MEAN  
 1.- [Instalar entorno de trabajo](https://github.com/manviny/dispositivos-moviles/wiki/Instalar-entorno-de-trabajo)
