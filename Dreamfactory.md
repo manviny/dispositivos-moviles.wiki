@@ -5,7 +5,22 @@
 bower_components/angular-dreamfactory
 ```
 2.- Inyectar Dreamfactory al 'ngDreamFactory'  
-
+```javascript
+  .module('miApp', [
+    'ngAnimate',
+    'ngCookies',
+    'ngResource',
+    'ngRoute',
+    'ngSanitize',
+    'ngTouch',
+    'ngDreamFactory'    
+  ])
+  .constant('DSP_URL', 'http://indinet.es')
+  .constant('DSP_API_KEY', 'lamemoriagraficaApp')
+  .config(function ($httpProvider, DSP_API_KEY) {
+        $httpProvider.defaults.headers.common["X-DreamFactory-Application-Name"] = DSP_API_KEY;
+    })
+```
 3.- Crear login  
 ```javascript
 
