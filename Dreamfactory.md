@@ -1,11 +1,12 @@
 
-Instalar Dreamfactory para angular
+1.- Instalar Dreamfactory para angular
 ```javascript
 
 bower_components/angular-dreamfactory
 ```
+2.- Inyectar Dreamfactory al 'ngDreamFactory'  
 
-Crear login  
+3.- Crear login  
 ```javascript
 
   .controller('MainCtrl', function ($scope, DreamFactory, $http) {
